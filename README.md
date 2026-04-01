@@ -97,6 +97,24 @@ Fills application forms on Greenhouse, Lever, Workday, and Handshake using Chrom
 ### 6. `application-tracker` — Record Keeping
 Logs every application to an Excel spreadsheet (date, company, position, score, status, etc.) and saves JD snapshots as markdown. Provides weekly summaries.
 
+## Repository Structure
+
+```
+├── self-check/SKILL.md          ← Source files (for Claude Code CLI)
+├── job-search/SKILL.md
+├── ...4 more skill folders...
+├── self-check.skill             ← Packaged installers (for Cowork desktop app)
+├── job-search.skill
+├── ...4 more .skill files...
+├── config.example.yml           ← Template config (copy to config.yml)
+├── config.example.intern.yml    ← Filled sample config for reference
+├── validate_config.py           ← Config validator + interactive setup
+├── INSTALL.md                   ← Detailed installation guide
+└── requirements.txt             ← Python dependencies
+```
+
+The folders and `.skill` files are **not duplicates** — they serve different installation methods. The folders contain the raw SKILL.md source files used by Claude Code CLI (`cp -r` to `~/.claude/skills/`). The `.skill` files are packaged versions of the same skills for one-click import in Cowork's desktop app.
+
 ## Configuration
 
 All personal data lives in `config.yml` (gitignored). The example template `config.example.yml` documents every field:
