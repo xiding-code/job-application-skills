@@ -1,0 +1,174 @@
+# ============================================================
+# Job Application Skills — User Configuration
+# ============================================================
+# Copy this file to config.yml and fill in your information.
+# config.yml is gitignored — your personal data stays private.
+# ============================================================
+
+# --- Personal Info ---
+personal:
+  first_name: "Your First Name"
+  last_name: "Your Last Name"
+  preferred_name: "Your Preferred Name"    # leave blank if same as first_name
+  email: "you@example.com"
+  phone: "1234567890"
+  country: "United States"
+
+# --- Education ---
+education:
+  school: "Your University"
+  degree: "Master's Degree"                # or "Bachelor's Degree"
+  discipline: "Your Major"
+  start_year: 2024
+  end_year: 2026                           # expected graduation year
+
+# --- Work Experience ---
+work:
+  current_company: "Your Current Employer"
+  current_title: "Your Current Title"
+  years_of_experience: 1
+
+# --- Skills ---
+# List your technical skills. The job-screener uses this to compute Skill Match.
+skills:
+  strong:
+    - "Python"
+    - "SQL"
+    - "Excel"
+    # add more...
+  familiar:
+    - "Tableau"
+    # add more...
+  not_in_stack:                            # skills you do NOT have — auto-deduct
+    - "C++"
+    - "Java"
+    # add more...
+
+# --- Key Projects ---
+# Each project should have: name, one-line summary, and key metrics/details.
+# The cover-letter-writer draws from these to craft specific narratives.
+projects:
+  - name: "Project Alpha"
+    summary: "Brief description of what you did and the impact"
+    details: "Specific metrics, tools used, challenges overcome"
+  - name: "Project Beta"
+    summary: "Brief description"
+    details: "Specific metrics and outcomes"
+
+# --- Visa / Work Authorization ---
+visa:
+  authorized_to_work: true                 # legally authorized in your country?
+  needs_sponsorship: true                  # need visa sponsorship long-term?
+  work_permit_type: "OPT/CPT"             # e.g., OPT, CPT, H-1B, TN, none
+  kill_on_no_sponsorship: true             # auto-BLACKLIST if posting says "no sponsorship"?
+
+# --- Location Preferences ---
+location:
+  current_city: "Boston, MA"
+  preferred_cities:
+    - "Boston, MA"
+    - "New York, NY"
+    - "Remote"
+  willing_to_relocate: true
+
+# --- Job Search Preferences ---
+search:
+  job_type: "Internship"                   # Internship, Full-time, Co-op, etc.
+  target_roles:                            # search queries to rotate through
+    - "Data Analyst Intern"
+    - "Data Science Intern"
+    - "Business Analyst Intern"
+    - "Analytics Intern"
+  freshness_days: 7                        # only show jobs posted within N days
+  max_jobs_per_run: 10                     # stop after scoring this many jobs per run (saves token usage)
+  max_apply_per_run: 3                     # stop after submitting this many applications per run
+  platforms:
+    handshake: true
+    linkedin: true
+    indeed: false
+    glassdoor: false
+
+# --- Screener Rubric Weights ---
+# Must sum to 1.0. Adjust to your priorities.
+rubric:
+  freshness_weight: 0.20
+  skill_match_weight: 0.35
+  experience_match_weight: 0.20
+  visa_weight: 0.25
+  apply_threshold: 8.5                     # >= this score → auto APPLY
+  ask_threshold: 7.5                       # >= this score → ASK user to decide
+  # below ask_threshold → SKIP
+
+# --- Cover Letter Settings ---
+cover_letter:
+  must_write: true                         # always write CL if upload field exists?
+  max_words: 330
+  font: "Times-Roman"
+  debate_rounds_max: 3                     # max iterations of 3-agent debate
+  score_threshold: 8                       # both critics must score >= this
+
+# --- Application Form Defaults ---
+# Default answers for common dropdown questions.
+form_defaults:
+  gender: "Prefer not to say"              # or "Male", "Female", etc.
+  race_ethnicity: "Prefer not to say"      # or your answer
+  veteran_status: "No"
+  disability: "Prefer not to say"
+  first_gen_college: "Ask me"              # "Yes", "No", or "Ask me" to prompt
+  how_heard: "Handshake"                   # default referral source
+  spoken_languages:
+    - "Mandarin"
+  written_languages:
+    - "Mandarin"
+
+# --- File Paths ---
+# Where your resume and cover letters live on YOUR computer.
+# The application-filler uses these for file uploads.
+files:
+  resume: "~/Desktop/academic works/Your_Resume.pdf"
+  cover_letter_dir: "~/Desktop/academic works/"
+  tracker_dir: "~/Desktop/academic works/"
+
+# --- Registered Files & Folders ---
+# Files and folders you want the skills to know about.
+# self-check reads these at session start so cover-letter-writer,
+# job-screener, and application-filler can reference them.
+# You can add entries here manually, or say "remember this file"
+# in a conversation and self-check will add it for you.
+#
+# Types:
+#   resume       — your resume (only one active at a time)
+#   portfolio    — portfolio site, GitHub, personal website
+#   transcript   — academic transcript
+#   writing      — writing sample, research paper
+#   certificate  — certification or award
+#   project_doc  — project documentation, reports
+#   reference    — reference letter
+#   other        — anything else
+registered_files:
+  # - path: "~/Desktop/academic works/My_Portfolio.pdf"
+  #   type: "portfolio"
+  #   description: "Design portfolio with 5 case studies"
+  # - path: "~/Documents/transcript.pdf"
+  #   type: "transcript"
+  #   description: "BU unofficial transcript"
+  # - path: "~/Projects/capstone/"
+  #   type: "project_doc"
+  #   description: "Capstone project code and report"
+
+# --- Domain Expertise ---
+# Brief descriptions of your strongest domain areas.
+# Used by job-screener for Experience Match scoring.
+domain_expertise:
+  - "data transformation and pipeline work"
+  - "dashboard design and visualization"
+  # add more...
+
+# --- Primary Strength ---
+# What is your #1 differentiator? The screener weights this heavily.
+primary_strength: "analytical skills"
+primary_strength_evidence: >
+  Describe the evidence for your primary strength here.
+  E.g., "surfaced silent data failures in 15.6M-row dataset,
+  multi-round stakeholder clarification, dashboards that changed
+  analysis direction."

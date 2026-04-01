@@ -1,0 +1,142 @@
+# ============================================================
+# SAMPLE CONFIG — International Graduate Student (Data/Analytics Intern)
+# ============================================================
+# This is a filled-in example for a grad student seeking
+# summer data analyst / data science internships in the US.
+# Copy to config.yml and replace with YOUR actual information.
+# ============================================================
+
+personal:
+  first_name: "Jane"
+  last_name: "Smith"
+  preferred_name: "Jane"
+  email: "jsmith@university.edu"
+  phone: "6175551234"
+  country: "United States"
+
+education:
+  school: "Example University"
+  degree: "Master's Degree"
+  discipline: "Business Analytics"
+  start_year: 2025
+  end_year: 2027
+
+work:
+  current_company: "Example University"
+  current_title: "Research Assistant"
+  years_of_experience: 1
+
+skills:
+  strong:
+    - "Python"
+    - "SQL"
+    - "pandas"
+    - "scikit-learn"
+    - "Excel"
+    - "Tableau"
+    - "Git"
+  familiar:
+    - "R"
+    - "Power BI"
+    - "AWS"
+    - "Docker"
+  not_in_stack:
+    - "C++"
+    - "Java"
+    - "Go"
+    - "Kubernetes"
+    - "React"
+    - "Spark"
+
+projects:
+  - name: "Customer Churn Prediction"
+    summary: "Built ML pipeline to predict customer churn for a telecom company"
+    details: "Cleaned 500K rows, engineered 20+ features, XGBoost model with 0.82 AUC-ROC, deployed dashboard in Streamlit"
+  - name: "Supply Chain Analytics Dashboard"
+    summary: "Created real-time analytics dashboard for warehouse operations"
+    details: "SQL data pipeline from 3 source systems, Tableau dashboard with 12 KPIs, reduced reporting time from 4 hours to 15 minutes"
+  - name: "NLP Sentiment Analysis"
+    summary: "Analyzed 100K product reviews to extract actionable insights"
+    details: "Python + spaCy + BERT, topic modeling, sentiment scoring, presented findings to stakeholders"
+
+visa:
+  authorized_to_work: true
+  needs_sponsorship: true
+  work_permit_type: "CPT"
+  kill_on_no_sponsorship: true
+
+location:
+  current_city: "Boston, MA"
+  preferred_cities:
+    - "Boston, MA"
+    - "New York, NY"
+    - "Remote"
+  willing_to_relocate: true
+
+search:
+  job_type: "Internship"
+  target_roles:
+    - "Data Analyst Intern"
+    - "Data Science Intern"
+    - "Business Analyst Intern"
+    - "Analytics Intern"
+    - "Machine Learning Intern"
+  freshness_days: 7
+  max_jobs_per_run: 10                     # stop after scoring this many jobs per run
+  max_apply_per_run: 3                     # stop after submitting this many applications per run
+  platforms:
+    handshake: true
+    linkedin: true
+    indeed: false
+    glassdoor: false
+
+rubric:
+  freshness_weight: 0.20
+  skill_match_weight: 0.35
+  experience_match_weight: 0.20
+  visa_weight: 0.25
+  apply_threshold: 8.5
+  ask_threshold: 7.5
+
+cover_letter:
+  must_write: true
+  max_words: 330
+  font: "Times-Roman"
+  debate_rounds_max: 3
+  score_threshold: 8
+
+form_defaults:
+  gender: "Prefer not to say"
+  race_ethnicity: "Prefer not to say"
+  veteran_status: "No"
+  disability: "Prefer not to say"
+  first_gen_college: "Ask me"
+  how_heard: "Handshake"
+  spoken_languages:
+    - "Mandarin"
+  written_languages:
+    - "Mandarin"
+
+files:
+  resume: "~/Desktop/Jane_Smith_Resume.pdf"
+  cover_letter_dir: "~/Desktop/job-applications/"
+  tracker_dir: "~/Desktop/job-applications/"
+
+registered_files:
+  - path: "~/Desktop/Jane_Smith_Resume.pdf"
+    type: "resume"
+    description: "Latest resume"
+  # - path: "~/Desktop/portfolio.pdf"
+  #   type: "portfolio"
+  #   description: "Data science project portfolio"
+
+domain_expertise:
+  - "data transformation and pipeline work"
+  - "dashboard design and visualization"
+  - "machine learning model development"
+
+primary_strength: "analytical skills"
+primary_strength_evidence: >
+  Built end-to-end ML pipeline handling 500K rows with complex feature
+  engineering. Supply chain dashboard reduced reporting time by 94%.
+  Consistently turns messy data into actionable business insights.

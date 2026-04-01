@@ -1,0 +1,25 @@
+# Personal configuration (contains PII)
+config.yml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Generated cover letters and tracker files
+# (these contain personal data and are per-user)
+*_CoverLetter_*.pdf
+Job_Tracker_*.xlsx
+*_JD_*.md
